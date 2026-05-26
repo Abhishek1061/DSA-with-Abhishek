@@ -27,6 +27,8 @@ public class WeakHashMapDemo {
         // Print cache contents after GC
         // Some entries may be cleared if their keys were collected
         System.out.println("Cache after running (some entries may be cleared): " + imageCache);
+
+
     }
 
     // Method to load entries into the cache
