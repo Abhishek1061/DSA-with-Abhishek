@@ -14,7 +14,6 @@ public class Example {
             System.out.print(num + " ");
         }
     }
-
     public static void bubbleSort(int [] arr){
         int x =  arr.length;
 
