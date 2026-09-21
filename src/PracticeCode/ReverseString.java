@@ -2,7 +2,6 @@ package PracticeCode;
 
 public class ReverseString {
     public static void main(String[] args) {
-
         String str = "Abhishek";
         System.out.println("Reversed String: " + reverseString(str));
 
