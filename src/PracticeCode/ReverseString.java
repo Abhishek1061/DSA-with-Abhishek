@@ -5,9 +5,16 @@ public class ReverseString {
 
         String str = "Abhishek";
 
-        for(int i = str.length()-1; i >= 0; i--){
-            System.out.print(str.charAt(i));
-        }
+        reverseString(str);
+        System.out.println("Reversed String: " + reverseString(str));
 
+    }
+
+    public static String reverseString(String str){
+        String reversedStr = "";
+        for(int i = str.length() -1; i >= 0; i--){
+            reversedStr += str.charAt(i);
+        }
+        return reversedStr;
     }
 }
