@@ -54,7 +54,6 @@ public class ReverseString {
     // =========================================================
     // VERSION 2: String Concatenation
     // =========================================================
-
     public static String reverseUsingString(String str) {
 
         String reversedStr = "";
