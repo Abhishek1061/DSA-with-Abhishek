@@ -1,5 +1,5 @@
 
-package Java8.MethodReferences;
+package Java8.MethodReference;
 
 import java.util.Arrays;
 import java.util.List;
